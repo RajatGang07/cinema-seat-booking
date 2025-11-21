@@ -235,7 +235,6 @@ const CinemaSeatBooking = ({
         </div>
 
         {/* Button */}
-
         <button onClick={handleBookingComplete} disabled={selectedSeats.length === 0} className={`px-6 py-3 rounded-lg text-white font-bold transition-all duration-200 ${selectedSeats.length === 0 ? 'bg-gray-400 cursor-not-allowed' : 'bg-green-600 hover:bg-green-700'}`}>
           {
             selectedSeats.length === 0 ? 'Select Seats to Book' : `Book ${selectedSeats.length} Seat(s) - ${currency}${selectedSeats.reduce((total, seat) => total + seat.price, 0)}`
